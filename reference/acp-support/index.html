@@ -230,7 +230,7 @@
 <td>Streaming messages, thoughts, plans and tool calls</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>Shared timeline renderer; Markdown is sanitized and raw HTML dropped.</td>
+<td>Shared timeline renderer; Markdown is sanitized and raw HTML shown as literal text.</td>
 </tr>
 <tr>
 <td>Chat</td>
@@ -384,14 +384,14 @@
 <td>Restart, reconnect and restore</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>Explicit only; no automatic restart, restore or prompt replay.</td>
+<td>Explicit only; no automatic restart, restore or prompt replay. A reconnect that fails or needs sign-in keeps the chat, its draft and its queued prompts.</td>
 </tr>
 <tr>
 <td>Security</td>
 <td>Untrusted content handling</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>Sanitized Markdown, no raw HTML, no remote prefetch, checked links. Agents still run with your OS permissions; there is no sandbox.</td>
+<td>Sanitized Markdown, raw HTML shown only as text, no remote prefetch, checked links. Agents still run with your OS permissions; there is no sandbox.</td>
 </tr>
 <tr>
 <td>Ecosystem</td>
