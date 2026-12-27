@@ -285,7 +285,7 @@
 <td>Draft features</td>
 <td>No</td>
 <td>No</td>
-<td>Agent skills, prompt suggestions, token usage, quotas, session archive/status, custom providers, MCP over ACP and proxy chains are not implemented.</td>
+<td>Agent skills, prompt suggestions, token usage, session archive/status, custom providers, MCP over ACP and proxy chains are not implemented.</td>
 </tr>
 <tr>
 <td>Auth</td>
@@ -307,6 +307,13 @@
 <td>Yes</td>
 <td>Yes</td>
 <td><code dir="auto">auth/status</code> and updates; the View menu shows the account and offers sign-in or sign-out (sign-out asks first).</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>Usage limits (draft)</td>
+<td>Yes</td>
+<td>Yes</td>
+<td><code dir="auto">quota/status</code> and updates: <strong>Plan usage</strong> in the sidebar of the web app and the terminal client, and one warning in the chat when a limit is nearly reached. After the error <code dir="auto">-32003</code> the chat offers to continue when the limit has reset.</td>
 </tr>
 <tr>
 <td>Auth</td>
