@@ -1,0 +1,668 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Changelog | Schaltpult</title><link rel="canonical" href="https://schaltpult.github.io/reference/changelog/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.5.3"/><meta name="generator" content="Starlight v0.43.4"/><meta property="og:title" content="Changelog"/><meta property="og:type" content="article"/><meta property="og:url" content="https://schaltpult.github.io/reference/changelog/"/><meta property="og:locale" content="en"/><meta property="og:description" content="What is new, changed and fixed in each Schaltpult release."/><meta property="og:site_name" content="Schaltpult"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="What is new, changed and fixed in each Schaltpult release."/><style>
+:root { color-scheme: dark; --sp-bg: #181825;--sp-surface: #1e1e2e;--sp-surface-2: #313244;--sp-surface-3: #45475a;--sp-thought-bg: #262636;--sp-border: #45475a;--sp-border-strong: #6c7086;--sp-text: #cdd6f4;--sp-text-2: #a6adc8;--sp-text-3: #9399b2;--sp-accent: #fab387;--sp-accent-hover: #fcc5a3;--sp-accent-text: #fab387;--sp-focus: #fab387;--sp-accent-soft: #41363c;--sp-on-accent: #11111b;--sp-warn: #f9e2af;--sp-warn-text: #f9e2af;--sp-warn-soft: #3d3940;--sp-ok: #a6e3a1;--sp-ok-soft: #313a3e;--sp-bad: #f38ba8;--sp-bad-soft: #3c2d3f;--sp-info: #89b4fa;--sp-info-soft: #2d334b;--sp-diff-add-bg: #313a3e;--sp-diff-add-fg: #a6e3a1;--sp-diff-del-bg: #3c2d3f;--sp-diff-del-fg: #f38ba8;--sp-shadow-color: rgb(0 0 0 / 0.35);--sp-shadow-1: 0 1px 2px rgb(0 0 0 / 0.35);--sp-shadow-2: 0 2px 8px rgb(0 0 0 / 0.45);--sp-shadow-3: 0 12px 32px rgb(0 0 0 / 0.6);--sp-scrim: rgb(17 17 27 / 0.55);--sp-ring-inset: rgb(17 17 27 / .35); --sp-1: 4px;--sp-2: 8px;--sp-3: 12px;--sp-4: 16px;--sp-5: 20px;--sp-6: 24px;--sp-8: 32px;--sp-font-sans: "Inter var", system-ui, -apple-system, "Segoe UI", sans-serif;--sp-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;--sp-text-xs: 11.5px;--sp-text-sm: 12.5px;--sp-text-md: 14px;--sp-text-lg: 16px;--sp-text-xl: 20px;--sp-leading: 1.55;--sp-leading-tight: 1.3;--sp-radius-sm: 6px;--sp-radius-md: 8px;--sp-radius-lg: 12px;--sp-radius-pill: 999px;--sp-ease: cubic-bezier(.2, .7, .2, 1);--sp-fast: 120ms;--sp-med: 200ms; --site-heading: #eceffc;--site-soft: #bac2de;--site-deep: #11111b;--site-field: #313244;--site-paper: #1e1e2e;--site-paper-alt: #181825;--site-pill: #eceffc;--site-pill-ink: #11111b;--site-accent-hover: #fcc5a3;--site-code: #11111b;--site-term-text: #cdd6f4;--site-term-text-2: #a6adc8;--site-term-border: #45475a;--site-term-ok: #a6e3a1;--site-term-bad: #f38ba8;--site-term-warn: #f9e2af;--site-ink: #11111b;--site-caution: #f9e2af; }
+:root[data-theme='light'] { color-scheme: light; --sp-bg: #e6e9ef;--sp-surface: #eff1f5;--sp-surface-2: #dce0e8;--sp-surface-3: #bcc0cc;--sp-thought-bg: #e5e7ee;--sp-border: #bcc0cc;--sp-border-strong: #7c7f93;--sp-text: #4c4f69;--sp-text-2: #5c5f77;--sp-text-3: #5c5f77;--sp-accent: #fe640b;--sp-accent-hover: #fe640b;--sp-accent-text: #aa4407;--sp-focus: #aa4407;--sp-accent-soft: #f6dccb;--sp-on-accent: #11111b;--sp-warn: #df8e1d;--sp-warn-text: #8a5a0f;--sp-warn-soft: #f1e3cb;--sp-ok: #2d751e;--sp-ok-soft: #d9ead3;--sp-bad: #bd0e33;--sp-bad-soft: #f3d0d8;--sp-info: #0a54e7;--sp-info-soft: #d3def7;--sp-diff-add-bg: #d9ead3;--sp-diff-add-fg: #2d751e;--sp-diff-del-bg: #f3d0d8;--sp-diff-del-fg: #b00d30;--sp-shadow-color: rgb(76 79 105 / 0.08);--sp-shadow-1: 0 1px 2px rgb(76 79 105 / 0.08);--sp-shadow-2: 0 2px 8px rgb(76 79 105 / 0.12);--sp-shadow-3: 0 12px 32px rgb(76 79 105 / 0.18);--sp-scrim: rgb(76 79 105 / 0.28);--sp-ring-inset: rgb(17 17 27 / .35); --site-heading: #1e1e2e;--site-soft: #4c4f69;--site-deep: #dce0e8;--site-field: #ccd0da;--site-paper: #fbfcfe;--site-paper-alt: #eff1f5;--site-pill: #1e1e2e;--site-pill-ink: #ffffff;--site-code: #1e1e2e; }
+:root, :root[data-theme='light'] { 
+  --sl-color-white: var(--site-heading);
+  --sl-color-gray-1: var(--sp-text);
+  --sl-color-gray-2: var(--sp-text-2);
+  --sl-color-gray-3: var(--sp-text-3);
+  --sl-color-gray-4: var(--sp-border-strong);
+  --sl-color-gray-5: var(--sp-border);
+  --sl-color-gray-6: var(--sp-surface-2);
+  --sl-color-gray-7: var(--sp-surface-2);
+  --sl-color-black: var(--site-paper);
+  --sl-color-accent-low: var(--sp-accent-soft);
+  --sl-color-accent: var(--sp-accent);
+  --sl-color-accent-high: var(--sp-accent-text);
+  --sl-color-text: var(--sp-text);
+  --sl-color-text-accent: var(--sp-accent-text);
+  --sl-color-text-invert: var(--sp-on-accent);
+  --sl-color-bg: var(--site-paper);
+  --sl-color-bg-nav: var(--site-paper);
+  --sl-color-bg-sidebar: var(--site-paper);
+  --sl-color-bg-inline-code: var(--sp-surface-2);
+  --sl-color-bg-accent: var(--sp-accent);
+  --sl-color-hairline: var(--sp-border);
+  --sl-color-hairline-light: var(--sp-border);
+  --sl-color-hairline-shade: var(--sp-border);
+  --sl-color-backdrop-overlay: var(--sp-scrim);
+  --sl-color-blue-low: var(--sp-info-soft);
+  --sl-color-blue: var(--sp-info);
+  --sl-color-blue-high: var(--sp-info);
+  --sl-color-orange-low: var(--sp-warn-soft);
+  --sl-color-orange: var(--sp-warn);
+  --sl-color-orange-high: var(--sp-warn-text);
+  --sl-color-green-low: var(--sp-ok-soft);
+  --sl-color-green: var(--sp-ok);
+  --sl-color-green-high: var(--sp-ok);
+  --sl-color-red-low: var(--sp-bad-soft);
+  --sl-color-red: var(--sp-bad);
+  --sl-color-red-high: var(--sp-bad);
+  --sl-color-purple-low: var(--sp-accent-soft);
+  --sl-color-purple: var(--sp-accent);
+  --sl-color-purple-high: var(--sp-accent-text);
+  --sl-shadow-sm: var(--sp-shadow-1);
+  --sl-shadow-md: var(--sp-shadow-2);
+  --sl-shadow-lg: var(--sp-shadow-3);
+ }
+</style><script>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+	})();
+</script><link rel="stylesheet" href="/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/_astro/common.8d08Tew3.css"><style>@layer starlight.components.icon{svg[data-astro-cid-hkc32dio]{color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
+@layer starlight.components{.sl-steps{--bullet-size:calc(var(--sl-line-height) * 1rem);--bullet-margin:.375rem;counter-reset:steps-counter var(--sl-steps-start,0);padding-inline-start:0;list-style:none}.sl-steps>li{counter-increment:steps-counter;padding-inline-start:calc(var(--bullet-size) + 1rem);min-height:calc(var(--bullet-size) + var(--bullet-margin));padding-bottom:1px;position:relative}.sl-steps>li+li{margin-top:0}.sl-steps>li:before{content:counter(steps-counter);top:0;width:var(--bullet-size);height:var(--bullet-size);line-height:var(--bullet-size);font-size:var(--sl-text-xs);text-align:center;color:var(--sl-color-white);background-color:var(--sl-color-gray-6);box-shadow:inset 0 0 0 1px var(--sl-color-gray-5);border-radius:99rem;font-weight:600;position:absolute;inset-inline-start:0}.sl-steps>li:after{--guide-width:1px;content:"";top:calc(var(--bullet-size) + var(--bullet-margin));bottom:var(--bullet-margin);width:var(--guide-width);background-color:var(--sl-color-hairline-light);position:absolute;inset-inline-start:calc((var(--bullet-size) - var(--guide-width)) / 2)}}@layer starlight.content{.sl-steps>li>:first-child{--lh:calc(1em * var(--sl-line-height));--shift-y:calc(.5 * (var(--bullet-size) - var(--lh)));transform:translateY(var(--shift-y));margin-bottom:var(--shift-y)}.sl-steps>li>:first-child:where(h1,h2,h3,h4,h5,h6){--lh:calc(1em * var(--sl-line-height-headings))}@supports (--prop:1lh){.sl-steps>li>:first-child{--lh:1lh}}}.store-links[data-astro-cid-yndlbk22]{flex-wrap:wrap;gap:10px;display:flex}
+@layer starlight.components{.sl-link-button[data-astro-cid-dcqstdaq]{font-size:var(--sl-text-sm);outline-offset:.25rem;border:1px solid #0000;border-radius:999rem;align-items:center;gap:.5em;padding:.4375rem 1.125rem;line-height:1.1875;text-decoration:none;display:inline-flex}.sl-link-button[data-astro-cid-dcqstdaq].primary{background:var(--sl-color-text-accent);border-color:var(--sl-color-text-accent);color:var(--sl-color-black)}.sl-link-button[data-astro-cid-dcqstdaq].primary:hover{color:var(--sl-color-black)}.sl-link-button[data-astro-cid-dcqstdaq].secondary{border-color:inherit;color:var(--sl-color-white)}.sl-link-button[data-astro-cid-dcqstdaq].minimal{color:var(--sl-color-white);padding-inline:0}.sl-link-button[data-astro-cid-dcqstdaq] svg{flex-shrink:0}@media (width>=50rem){.sl-link-button[data-astro-cid-dcqstdaq]{font-size:var(--sl-text-base);padding:.9375rem 1.25rem}}.sl-markdown-content .sl-link-button[data-astro-cid-dcqstdaq]{margin-inline-end:1rem}.sl-markdown-content .sl-link-button[data-astro-cid-dcqstdaq]:not(:where(p *)){margin-block:1rem}}
+</style><script type="module" src="/_astro/page.BBhK4Yit.js"></script></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><a href="/" class="site-title sl-flex" data-astro-cid-6rvad3va><img class="light:sl-hidden print:hidden" alt="Schaltpult" src="/_astro/logo-dark.C66e86rZ.svg" width="64" height="64" data-astro-cid-6rvad3va><img class="dark:sl-hidden print:block" alt="Schaltpult" src="/_astro/logo-light.BwnSX13-.svg" width="64" height="64" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>Schaltpult</span></a></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/_astro/Search.astro_astro_type_script_index_0_lang.CIcUPm-U.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj><nav class="site-nav" aria-label="Site" data-astro-cid-o2gh7vpa><a href="/getting-started/" aria-current="true" data-astro-cid-o2gh7vpa>Docs</a><a href="/#install" data-astro-cid-o2gh7vpa>Install</a><a href="/#agents" data-astro-cid-o2gh7vpa>Agents</a><a href="/security/" data-astro-cid-o2gh7vpa>Security</a></nav><a href="https://github.com/schaltpult/schaltpult" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Main" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="0yzlej3" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Start here</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/getting-started/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Getting started</span></a></li><li data-astro-cid-rmhv4bp6><a href="/security/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Security and sandboxing</span></a></li><li data-astro-cid-rmhv4bp6><a href="/faq/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>FAQ</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Tutorials</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/tutorials/vscode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>VS Code</span></a></li><li data-astro-cid-rmhv4bp6><a href="/tutorials/webapp/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Web app</span></a></li><li data-astro-cid-rmhv4bp6><a href="/tutorials/tui/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Terminal client</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Guides</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/guides/webapp/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Web app</span></a></li><li data-astro-cid-rmhv4bp6><a href="/guides/tui/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Terminal client</span></a></li><li data-astro-cid-rmhv4bp6><a href="/guides/agent-configuration/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Agent configuration</span></a></li><li data-astro-cid-rmhv4bp6><a href="/guides/troubleshooting/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Troubleshooting</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Reference</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="3"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/design/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Design and architecture</span></a></li><li data-astro-cid-rmhv4bp6><a href="/reference/configuration/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Configuration</span></a></li><li data-astro-cid-rmhv4bp6><a href="/reference/vscode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>VS Code settings</span></a></li><li data-astro-cid-rmhv4bp6><a href="/reference/acp-support/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>ACP support</span></a></li><li data-astro-cid-rmhv4bp6><a href="/reference/changelog/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Changelog</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Gallery</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="4"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/gallery/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/gallery/vscode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>VS Code</span></a></li><li data-astro-cid-rmhv4bp6><a href="/gallery/webapp/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Web app</span></a></li><li data-astro-cid-rmhv4bp6><a href="/gallery/mobile/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Mobile</span></a></li><li data-astro-cid-rmhv4bp6><a href="/gallery/tui/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Terminal client</span></a></li></ul></details></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><nav class="site-nav" aria-label="Site" data-astro-cid-o2gh7vpa><a href="/getting-started/" aria-current="true" data-astro-cid-o2gh7vpa>Docs</a><a href="/#install" data-astro-cid-o2gh7vpa>Install</a><a href="/#agents" data-astro-cid-o2gh7vpa>Agents</a><a href="/security/" data-astro-cid-o2gh7vpa>Security</a></nav><a href="https://github.com/schaltpult/schaltpult" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="2" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.14.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.14.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.13.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.13.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.12.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.12.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.11.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.11.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.10.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.10.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.7" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.7</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.6" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.6</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.5.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.5.0</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="2"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.14.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.14.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.13.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.13.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.12.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.12.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.11.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.11.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.10.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.10.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.7" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.7</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.6" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.6</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.5.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.5.0</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="page-title" data-astro-cid-u72m6wot><h1 id="_top" data-astro-cid-u72m6wot>Changelog</h1><p data-astro-cid-u72m6wot>What is new, changed and fixed in each Schaltpult release.</p></div></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><h2 id="v0.14.0">0.14.0</h2>
+<p>27 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.13.0...0.14.0">Compare on GitHub</a></p>
+<h3 id="added">Added</h3>
+<ul>
+<li>The transcript shows when the agent compacts its context, with the summary it
+kept folded below, where the agent reports it.</li>
+<li><strong>Delete a session at the agent</strong> from its row in the Agents view, in every
+client. Offered only when the agent supports it and the chat is closed. It
+cannot be undone, so two questions come first. The messages sent in it also
+leave <strong>Search earlier messages</strong>. <strong>Forget</strong> still removes only the local
+entry.</li>
+<li>Plans and notices from more agents: Schaltpult now tells agents on ACP v1 that
+it takes them. Such a plan keeps one row and can be Markdown; a notice appears
+in the message bar.</li>
+<li>A Markdown plan shows the path of its file, when the agent names one.</li>
+<li>A tool call that works on a subagent links to that subagent’s conversation.</li>
+<li>A paused tool call says “paused” and no longer looks as if it were running.</li>
+<li>Terminal client: <strong>Keys</strong> in the menu lists every action with its first and
+second key and changes them: choose an action and press the new key. It counts
+at once.</li>
+<li>Terminal client: finished tool calls in a row fold into one line, as in the
+web app and VS Code.</li>
+<li>Terminal client: <code>Alt+T</code> and <code>Alt+R</code> go to the next display mode of tool calls
+and of reasoning.</li>
+<li><strong>Send now</strong> on a message that is already queued, in every client, while the
+agent runs on ACP v2. It overtakes the messages queued before it.</li>
+<li><strong>Continue after a usage limit</strong>, in every client. When the agent stops at a
+limit and reports it (ACP error <code>-32003</code>, for example current claude-agent-acp),
+the queue area says when it resets and offers to send a message then. Queued
+messages wait until that.</li>
+<li><strong>Continue by itself after a usage limit</strong>, for one chat, in every client: only
+after short limits (up to 24 hours) or after any. Off by default. The waiting
+message can be changed or cancelled as before, and after three limits in a row
+the chat asks again.</li>
+<li><strong>Plan usage</strong> in “This chat” (web app and terminal client): how much of each
+usage limit is used and when it resets, where the agent reports it, such as a
+current claude-agent-acp. Every client says once when a limit is nearly reached.</li>
+<li>“This chat” lists the messages that wait to be sent, with their buttons. While
+it does, they are not shown above the message box too.</li>
+<li>Terminal client: the buttons for waiting messages also stand above the message
+box. Where they do not fit, <strong>Manage</strong> opens them in a window.</li>
+<li>A form with several questions has a tab for each in the web app and VS Code, with
+a mark for answered and required ones. The terminal client shows one at a time;
+<code>Left</code> and <code>Right</code> go to another.</li>
+<li>A message that the agent took during a turn says “Added to the running turn”.</li>
+</ul>
+<h3 id="changed">Changed</h3>
+<ul>
+<li>Terminal client: a chat in the list names its directory only when it is not
+that of the open project, as in the web app.</li>
+<li>Web app and terminal client: an edit of <code>agents.json</code> or <code>settings.json</code> by
+hand counts at once, without a restart. A file with an error leaves the last
+good version in use, and a message says so.</li>
+<li>Web app server: only one server may use a state directory. A second one refuses
+to start and names the first, because each would undo the other’s changes.</li>
+<li>An agent whose consent cannot be saved does not start, in every client. The
+consent is withdrawn.</li>
+<li>Web app: <strong>Forget</strong> on a project asks first and says what stays on the server.</li>
+<li>Web app: Settings shows what the selected scope stores itself, or what it
+inherits.</li>
+<li>VS Code: the queue of waiting messages looks and reads as in the web app.</li>
+<li>VS Code: removing an agent closes all its chats, also when one of them does not
+stop. The agent then stays, and a message says how many did not stop. Queued
+messages that were cleared are counted.</li>
+</ul>
+<h3 id="fixed">Fixed</h3>
+<ul>
+<li>Question forms show the question itself. Before, some agents’ forms showed only
+a short title. What an option means is now visible text in the web app and VS
+Code, and a required choice is marked.</li>
+<li>Terminal client: closing a chat that has queued messages from the list or the
+menu shows its question. Before, it was hidden, and the key seemed to do nothing.</li>
+<li>Terminal client: the terminal’s own status and title say that a chat needs you
+only while a question or a permission request is open that you are not looking
+at, or a sign-in is needed. The end of a turn is reported as “done” and a failed
+one as “error”, and such a terminal gets no bell for them.</li>
+<li>Every client: the notification “The agent needs your answer” comes only for a
+question or a permission request. A sign-in has its own text.</li>
+<li>Reasoning stays open and keeps scrolling when you send a message during a turn.
+Before, it folded at once, and what the agent went on thinking stayed hidden.</li>
+<li>Web app and VS Code: the chat keeps following the newest text when the queue or
+the message box grows. Before, it stopped as if you had scrolled up. If you did
+scroll up inside a long message that is still growing, the text no longer moves.</li>
+<li>Terminal client: a message on its way to a busy agent stays visible above the
+message box. Before, it was shown nowhere until the agent took it.</li>
+<li>“Sending…” stays until its own message has arrived, also when you send another.</li>
+<li>An option that you change again while the first message is starting keeps the
+newer choice, and the message runs with it. Before, the older choice was sent
+last and won. If the agent refuses one choice, the others stay as they are.</li>
+<li>A tool call that the agent ended as cancelled says “cancelled”. Before, it
+looked for good as if the agent had yet to stop it.</li>
+<li>After a <strong>Stop</strong>, “Compacting context…” no longer stays when the agent does
+not say how the compaction ended.</li>
+<li>An agent’s image is shown when its type is written <code>image/jpg</code> or with capital
+letters.</li>
+<li>An agent’s option whose value is empty, such as “Default”, can be chosen.</li>
+<li>When a reconnect fails because the login has expired, the chat offers the
+sign-in. Some agents’ wording made it count as a deleted session, and its
+history entry and unsent text were removed.</li>
+<li>Closing a chat asks first when only a subagent waits for your answer. Before,
+the chat closed at once and the question was cancelled.</li>
+<li>VS Code, agent form, when the name already exists: <strong>Cancel</strong> removes only the
+question and saves nothing, and <strong>Override &amp; save</strong> saves what the form shows
+now, only over the agent that the question names.</li>
+<li>VS Code: a deleted session no longer comes back into the list when an older
+listing is still loading, and an open chat keeps its entry, title and pin when
+a listing that does not know it yet ends.</li>
+<li>VS Code: when only an environment value of an agent changes, for example
+another account, its old list of sessions goes.</li>
+<li>Web app and terminal client: a project that a second server or an editor added
+to <code>projects.json</code> stays when this server saves the next change.</li>
+<li>Password sign-in: addresses of one IPv6 network count as one client for the
+delay after wrong passwords, and only two passwords are checked at a time.
+An address that signed in before has one more check to itself, so others
+cannot keep it out.</li>
+<li>Web app and terminal client: when <strong>Start a new session</strong> on the recovery card
+fails, the old chat is shown again, and when another window closes the new
+chat, this one says so. Before, both left a chat on screen that was gone.</li>
+<li>Pinned chats and reopened sessions move to their place in the list at once.</li>
+<li>An update from the agent no longer takes the keyboard focus from the close
+question, the queue, the session options, a form or the inactivity warning,
+and no longer swallows a click on a queued message.</li>
+<li>Slash commands: a list closed with Escape stays closed, the chosen row stays
+in sight, and a choice with the mouse keeps the message box focused.</li>
+<li>A finished tool call no longer keeps its <strong>Stop</strong> button.</li>
+<li>Agents view: a click on the text of a question no longer opens the session,
+and a row folds at once also when its agent is slow to stop.</li>
+<li>An optional multiple choice can be left blank again after a choice is undone.</li>
+<li>Links to paths such as <code>~/../other</code> open the right file.</li>
+<li>Web app: the number in the title no longer counts questions answered in
+another window, the launcher keeps a first message that is too long and closes
+when you choose the chat behind it, and the project list is read again when
+its drawer opens.</li>
+<li>Terminal client: the help window and files with very long lines scroll to
+their end, and a command or file name with control characters is not offered,
+so it cannot act on the terminal.</li>
+<li>Terminal client: a long list of values no longer hides the name of its menu
+row, such as “Session options…”.</li>
+<li>One very long queue of unsent messages no longer makes the saved drafts of
+other chats disappear.</li>
+<li>An “always allow” rule that was removed in one window and saved again in
+another counts in both.</li>
+<li>VS Code: no notification for permission questions that are all on screen.</li>
+<li>VS Code: a favorite model whose saving failed goes back to what is saved, also
+after several quick changes, and is not saved along later.</li>
+<li>Question forms: a slow pattern from an agent no longer blocks the page or the
+server. It is checked only on answers short enough for it, or left out, and
+some harmless ones, such as a version with an optional “v”, are now checked.</li>
+<li>Files and diffs of a tool call open also when the agent uses a very long id.</li>
+<li>Terminal client: changing a key keeps the permissions of the settings file,
+and <strong>Stop</strong> for a server that has just ended no longer shows an error.</li>
+<li>Web app and VS Code: a message over 100,000 characters is no longer cut without
+a word. The message box keeps the whole text, says how long it is, and does not
+send it until it is shorter.</li>
+<li>Web app: <strong>Send later</strong> keeps the chosen time when the message is refused.</li>
+<li>A pasted image file no longer leaves its path in the saved draft, and a file
+that could not be attached because the chat stopped taking input is reported.</li>
+<li>After an attachment is removed, the keyboard focus stays in the list.</li>
+<li>Web app: a failed request while the page loads, or a failed switch of project,
+no longer makes the tab forget its last chat.</li>
+<li>Web app: a folder typed on the start page is kept when the list of projects
+arrives, and <strong>Reset</strong> also resets the height of the file tree.</li>
+<li>VS Code: <code>Esc</code> stops a turn again after a chat disappeared from the overview
+while its menu or rename field was open.</li>
+<li><strong>Review changes</strong>: an open file no longer folds when a sixth file changes.</li>
+<li>Keys and other launch values of an agent no longer appear in the reason of a
+failed message or start, or in the log lines about it.</li>
+<li>A damaged <code>configuration.json</code> no longer takes agents and settings from memory,
+and a new global agent no longer replaces an invalid entry of the same name.</li>
+<li>Web app and terminal client: a message that the server has not confirmed yet
+goes out only once when you switch chats and return, and a message in a second
+chat no longer loses track of the first.</li>
+<li>Web app: the first message is no longer lost when you close the launcher, and
+comes back when the start fails or is declined.</li>
+<li>Web app, agent form: <strong>Save</strong> also saves raw JSON that was typed but not applied,
+or refuses it. What you type during a save stays, and only a change of the same
+agent shows a notice.</li>
+<li>Web app: an unfinished edit in Settings can no longer be saved in another scope
+or project.</li>
+<li>Web app: a command marked in the slash list stays marked when the agent sends a
+new list, so <code>Enter</code> runs the one you chose.</li>
+<li>Web app: while the connection is lost, the auto-approve boxes, <strong>Save</strong> and
+<strong>Remove</strong> of saved prompts and the subagent rows are inactive, like the rest.</li>
+<li>ACP v2: the options of a subagent are shown. Before, the list was empty. Skills
+no longer turn into slash commands when the agent updates its commands.</li>
+<li>A tool call that was still open when a session is resumed without its history is
+no longer marked as done: it may still run.</li>
+<li>An agent’s error that reads “chat is not ready” counts as a failed message.
+Before, the message went back into the queue.</li>
+<li>After a reconnect, an idle chat no longer offers <strong>Send now</strong>.</li>
+<li>A message that was not delivered and is sent again while another request runs
+shows its result, and a saved session that fails to open again says so.</li>
+<li><strong>Start a new session</strong> while the connection is lost: the outcome shows when the
+connection returns, the draft moves along, and a failed start leads back to the
+old chat.</li>
+<li>Web app: a tab that reconnects shows the chat’s usage, title, queue and recovery
+cards at once, and no longer stays on a chat that is gone.</li>
+<li>The list of an agent’s sessions ends with an error when the agent does not start
+within 3 minutes or leaves a page unanswered for 1 minute. Before, it could load
+forever.</li>
+<li>Long answers of a subagent, and chats with large diffs, take less work to show.</li>
+<li>Text selected in an answer stays selected while the answer grows below it.</li>
+<li>The output of a running command follows its end only when you are there.</li>
+<li>The “new” marker appears also when the first unread row is hidden.</li>
+<li>VS Code: the <strong>Stop chat</strong> list offers whole chats only, and stopping a chat with
+attached files that were not sent asks first.</li>
+<li>VS Code: opening a subagent keeps the place where you were reading, <strong>Next
+input</strong> counts waiting subagents, and the message box keeps the height you set
+when the panel is opened again.</li>
+<li>Terminal client: an option can be set back while its change is on its way.</li>
+</ul>
+<h2 id="v0.13.0">0.13.0</h2>
+<p>25 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.12.0...0.13.0">Compare on GitHub</a></p>
+<h3 id="added-1">Added</h3>
+<ul>
+<li><strong>Find in this chat</strong> (<code>Alt+K</code>, or the menu) in the web app and VS Code:
+searches messages, tools and reasoning, goes from match to match and unfolds
+what a match is folded in.</li>
+<li><strong>This chat</strong>, a pane beside the conversation in the web app and the terminal
+client: context use and cost, the agent’s plan with its progress, and running
+subagents and background work, with <strong>Stop</strong> where the agent offers it. A click
+goes to the plan, the tool or the subagent. <code>Alt+I</code> shows and hides it. The
+terminal shows it by itself from 140 columns on while there is a plan or
+something runs; the web app has it as a tab beside Files.</li>
+<li>Terminal client: the transcript search also finds text in folded tools and
+thoughts, has the keys <code>F12</code> and <code>Alt+K</code> beside <code>Ctrl+Shift+F</code>, and is in the
+menu.</li>
+<li>Terminal client: <code>F10</code> also shows and hides “This chat”, because zellij uses
+<code>Alt+I</code> and <code>Alt+K</code> itself.</li>
+<li>On/off options of an agent, such as a fast mode, are shown and can be switched
+in every client: a checkbox beside the other session options, and in the
+terminal client an entry that <code>Enter</code> switches. They work with ACP v1 and v2.</li>
+<li>Terminal client: a right click, or <code>Alt+M</code>, on a chat, agent or saved session
+opens a menu with what can be done with it, such as rename, pin or stop a chat
+that is not open, or edit and remove an agent.</li>
+<li>Terminal client: the web app’s six themes, with text and background colours,
+under “This terminal client” in the menu. The terminal’s own colours stay the
+default.</li>
+</ul>
+<h3 id="changed-1">Changed</h3>
+<ul>
+<li>Going back to an earlier message (<strong>Edit here</strong>) now needs an agent that uses
+ACP v2. The protocol dropped it from v1. Forking still works with both.</li>
+<li>Updated the ACP SDK to 2.16.1 and the Markdown parser to 18.4.4.</li>
+</ul>
+<h3 id="fixed-1">Fixed</h3>
+<ul>
+<li>Terminal client: <code>Ctrl+C</code> in the external editor no longer closes the client
+now and then.</li>
+<li>An agent that reports token counts no longer adds an “Unsupported update”
+warning to the chat.</li>
+<li>Web app and VS Code: in a browser without its own scroll anchoring, the line
+after a finished turn no longer moves the text you are reading when it comes
+in above it.</li>
+<li>Terminal client: while the transcript search is open, an update of the chat no
+longer moves the keys to the message box, and <code>Esc</code> closes the search instead
+of asking to stop the agent.</li>
+</ul>
+<h2 id="v0.12.0">0.12.0</h2>
+<p>25 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.11.0...0.12.0">Compare on GitHub</a></p>
+<h3 id="fixed-2">Fixed</h3>
+<ul>
+<li>Terminal client: a draft is offered again after quitting with “keep the server running”.</li>
+<li>Terminal client: quitting warns about scheduled messages that will not be sent on time.</li>
+<li>Review changes: a comment draft follows the selected lines and carries over to another line or file instead of being lost.</li>
+<li>Send later: editing a message that is due after tomorrow shows its date, and it keeps its day when only the time changes.</li>
+<li>Commands and addresses shown for a decision write out every invisible character.</li>
+<li>A crash or a second reconnect while the history is loading keeps the earlier transcript instead of leaving an empty chat; a session whose load failed is loaded again on <strong>Reconnect</strong>.</li>
+<li>A cancelled or failed load no longer leaves the old session’s title, usage and commands in the chat.</li>
+<li>Subagents: a running one no longer looks inactive after a reconnect, earlier ones stay listed when a new one starts, and nothing is listed below a collapsed parent.</li>
+<li>ACP v2: images in a message that the agent sends or replaces as a whole are shown as images instead of the text “[image]”, and such messages count as progress, so there is no false inactivity warning.</li>
+<li>Content of a type Schaltpult does not know shows a label with its type, also in streamed messages.</li>
+<li>Agent forms: a number you emptied stays empty instead of returning to its default or cancelling the question.</li>
+<li>Errors and warnings of the running turn stay in the message bar when you answer a question.</li>
+<li>Messages of only spaces or line breaks are not sent.</li>
+<li><strong>Save as Markdown</strong> includes plans that the agent wrote as Markdown.</li>
+<li>A chat whose first message was stopped while its session was being set up appears in the history after the next message.</li>
+<li>Model and option lists scroll with the arrow keys and keep their position when they are redrawn.</li>
+<li>VS Code: with <code>schaltpult.defaultChatLocation</code> set to <code>editor</code>, the chat opens in a tab again when VS Code did not restore the earlier tab, instead of staying in the sidebar.</li>
+<li>VS Code: closing the chat tab moves the chat to the sidebar only until the window is reloaded; it no longer overrides <code>schaltpult.defaultChatLocation</code> for the workspace. Only <strong>Move Chat to Sidebar</strong> is remembered. In a workspace where you closed the tab with an earlier version, run <strong>Open Chat in Editor</strong> once.</li>
+<li>Review changes: a comment you are typing keeps the focus when the agent changes the same file.</li>
+<li>Web app: agent management recovers from a lost connection and keeps the typed values, and <strong>Use current</strong> reports a value it cannot use.</li>
+<li>Web app: an open Diagnostics drawer loads again after a reconnect.</li>
+<li>Web app: opening a place in a file on a narrow window keeps the line mark.</li>
+<li>Terminal client: opening another chat just before or during a connection loss no longer blocks the reconnect; actions on undelivered messages say that they need the connection.</li>
+<li>Terminal client: the menu offers a restart only when the agent can be restarted.</li>
+<li>VS Code: a restart that fails gives the reason.</li>
+<li>VS Code: <strong>Open conversation</strong> on a notification goes to the subagent that asks, and a question that arrives while the chat is hidden marks it unread.</li>
+<li>VS Code: removing an agent goes on to another open chat instead of the welcome page and ends the agent’s session listing process.</li>
+<li>VS Code: messages about a closed chat use the title you gave it.</li>
+</ul>
+<h2 id="v0.11.0">0.11.0</h2>
+<p>24 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.10.0...0.11.0">Compare on GitHub</a></p>
+<h3 id="added-2">Added</h3>
+<ul>
+<li><strong>Continue in the browser…</strong> in the terminal menu gives a link that shows
+the chat in the web app, to click or copy. It signs one browser in and works
+for 5 minutes.</li>
+<li><strong>Quit, but keep the server running</strong> in the terminal menu; the next client
+joins the server, and can stop it from the menu.</li>
+<li><code>--host</code>, <code>--port</code> and <code>--auth-file</code> in the terminal client for the server it
+starts, as in the standalone server.</li>
+<li><strong>Agent definitions…</strong> in the terminal menu adds, edits and removes agents,
+for one project or for all; <strong>Add agent…</strong> also stands in the list of a new
+chat.</li>
+<li>The terminal shows the model and the other <strong>session options below the message
+box</strong>, like the other clients. Click one to change it, or press <code>Alt+O</code>
+(<code>/options</code>) for all of them on one page, where Enter unfolds an option’s
+values and typing finds a value of any option. <code>/model</code> opens the models;
+<code>/model opus</code> filters.</li>
+<li>Links in answers and in the question to open a website are terminal links
+(OSC 8) in every terminal.</li>
+</ul>
+<h3 id="changed-2">Changed</h3>
+<ul>
+<li>Slash commands are listed by alphabet, in all clients; the best matches still
+come first. The key names at the bottom of the terminal go by key number.</li>
+<li>Starting the server on a non-loopback address prints a warning on stderr that
+it is reachable from the network.</li>
+</ul>
+<h3 id="fixed-3">Fixed</h3>
+<ul>
+<li>A sign-in link from the terminal client opens the project also when no chat is
+open there.</li>
+<li>Terminal client: a second quick click on a button, a menu or list entry, the
+first line or the key bar was ignored.</li>
+<li>Web app: <strong>Add agent</strong> changed the save scope back to <strong>This project</strong> when
+<strong>Global</strong> was chosen first. The message after saving now names the scope.</li>
+</ul>
+<h2 id="v0.10.0">0.10.0</h2>
+<p>24 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.9.1...0.10.0">Compare on GitHub</a></p>
+<h3 id="added-3">Added</h3>
+<ul>
+<li>Complete file paths with <code>@</code> in the web app and VS Code.</li>
+<li>Add the editor selection, files or problems to the chat from VS Code.</li>
+<li>Comment on lines in <strong>Review changes</strong> and send the notes with the message.</li>
+<li>Quote an answer in a reply; saved prompts.</li>
+<li><strong>Always allow…</strong> on a permission card: a rule for reads and searches in the
+project or for one exact command, listed with <strong>Remove</strong> in the web app
+settings, a VS Code command and the terminal menu.</li>
+<li>Warn when the context use is about 80% full.</li>
+<li>“While you were away” summary on the unread marker, and marking a chat as
+unread.</li>
+<li>Chat counts in the page and terminal title, and an optional sound in the web
+app.</li>
+<li>Icon and name in the web app header, sign-in form and start page.</li>
+<li><strong>Send later</strong> schedules a message for a time you choose, in all clients,
+while the server runs and the chat stays open; a message that is more than
+15 minutes late or comes back after a restart is held.</li>
+<li>Drafts and waiting messages survive a restart: opening the session again puts
+the draft in the message box and the queue back paused, and nothing is sent
+by itself. The <code>keepUnsent</code> setting turns this off and removes what is saved.</li>
+<li><strong>Your messages</strong> list (<code>Alt+J</code>) in the open chat, in every client.</li>
+<li>A line after a finished turn gives its duration and tool call count.</li>
+<li>Keyboard shortcuts overview behind <code>?</code> in the web app.</li>
+</ul>
+<h3 id="changed-3">Changed</h3>
+<ul>
+<li>Streamed text updates once per drawn frame, so fast output no longer blocks
+clicks or switching chats.</li>
+</ul>
+<h3 id="fixed-4">Fixed</h3>
+<ul>
+<li>Terminal client: the reading place returns to the same text when “New since
+you left” appears or goes.</li>
+<li>The line after a finished turn stays in place when the next turn begins.</li>
+</ul>
+<h2 id="v0.9.1">0.9.1</h2>
+<p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.9.0...0.9.1">Compare on GitHub</a></p>
+<h3 id="added-4">Added</h3>
+<ul>
+<li>Terminal client: <strong>Add project…</strong> in the project list; it asks for the path at
+once, asks again when the path is refused, and Esc returns to the project.</li>
+</ul>
+<h3 id="changed-4">Changed</h3>
+<ul>
+<li>Website tutorial, guide and FAQ explain adding a project from the terminal
+client and that chats of all projects are visible at once.</li>
+</ul>
+<h2 id="v0.9.0">0.9.0</h2>
+<p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.8.1...0.9.0">Compare on GitHub</a></p>
+<h3 id="added-5">Added</h3>
+<ul>
+<li>Supervise chats across several projects at once in the web app and terminal
+client: chats grouped under project headers, opening another project’s chat,
+and starting a chat from its project header.</li>
+<li>Agents pane over all projects, listing every project’s saved sessions, with a
+filter in the web app, VS Code and terminal client.</li>
+<li>Web app: change the project without reloading the page.</li>
+<li>Returning to a project restores the chat, draft and reading place you left
+(web app and terminal client).</li>
+<li>Attention across all projects: bell, pending-request strip, <strong>Next needing
+input</strong>, notifications and terminal status cover every project.</li>
+<li>Terminal client: project line with git branch, project menu, scrollbars, and
+mouse wheel scrolling without moving the selection.</li>
+<li>Web app: git branch in the header.</li>
+<li>Website tutorials, screenshots and videos cover several projects.</li>
+</ul>
+<h3 id="fixed-5">Fixed</h3>
+<ul>
+<li>Terminal client: F7 jumps to a waiting chat in any project, and an agent
+chosen for a new chat starts only in its project.</li>
+<li>Terminal client: text over the size limit stays in the message box and only
+the draft sent to the server is shortened.</li>
+<li>Web app: the password form still appears after changing project, and the chat
+pane takes no input while leaving a project.</li>
+<li>A reconnecting client no longer repeats “Sending…” while the agent works.</li>
+<li>Repositories in Git’s reftable format show no branch instead of an invalid
+branch name; a project whose directory is gone can be forgotten once nothing
+is running.</li>
+</ul>
+<h2 id="v0.8.1">0.8.1</h2>
+<p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.8.0...0.8.1">Compare on GitHub</a></p>
+<h3 id="added-6">Added</h3>
+<ul>
+<li>New chat faders icon, with a PNG icon for the VS Code Marketplace.</li>
+<li>Demo videos on the front page, including a tour of one live chat on the
+browser, phone and terminal client.</li>
+<li>Prompt search shows when an agent is waiting and survives a lost connection.</li>
+</ul>
+<h3 id="changed-5">Changed</h3>
+<ul>
+<li>Terminal client: unsent text is kept across a chat switch, and a command that
+cannot be sent while offline says so.</li>
+<li>An option pick whose answer was lost with the connection no longer stays
+pending after reconnecting (web app too).</li>
+<li>Terminal client package works on any platform (Node 24; tested on Linux,
+expected on macOS, use WSL2 on Windows).</li>
+</ul>
+<h3 id="fixed-6">Fixed</h3>
+<ul>
+<li>Token counts near one million show “1m” instead of “1000k”.</li>
+<li>Saving a chat as Markdown no longer puts headings inside tool lists.</li>
+<li>Terminal thumbnails on the website are cropped at the pane edge without
+cutting content.</li>
+</ul>
+<h2 id="v0.8.0">0.8.0</h2>
+<p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.7...0.8.0">Compare on GitHub</a></p>
+<h3 id="added-7">Added</h3>
+<ul>
+<li>Terminal client: chat in the terminal, with subagents, saved sessions, forks,
+files, attachments and reset; starts its own server or joins one that already
+runs.</li>
+<li>Terminal client: Agents pane, draggable borders, reading place, find, copy,
+favourites, display modes, and starting chats in another project or directory.</li>
+<li>Chat comforts in the web app, VS Code and terminal client: jump between your
+messages, search earlier messages, pin chats, save a chat as Markdown, mark
+new text, and notify when an agent is done; VS Code and terminal can write
+messages in an editor.</li>
+<li><strong>Review changes</strong>: every file a chat changed, in the web app, VS Code and
+terminal client.</li>
+<li>Paste clipboard images into the terminal client, also over SSH.</li>
+<li>Website redesign: landing page, docs, gallery and terminal client tutorial.</li>
+</ul>
+<h3 id="changed-6">Changed</h3>
+<ul>
+<li>The web app lists Agents above Running agents, as VS Code does.</li>
+</ul>
+<h3 id="fixed-7">Fixed</h3>
+<ul>
+<li>Terminal client: Ctrl+C in the external editor no longer quits the client or
+its server; two clients can no longer start two servers on the same state.</li>
+<li>Terminal client: a new question ignores stray input for a moment; completion
+offers only folders that were listed.</li>
+<li>Focus stays on the restart confirmation when redrawn, and Tab can leave a
+View menu that scrolls.</li>
+</ul>
+<h2 id="v0.7">0.7</h2>
+<p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.6...0.7">Compare on GitHub</a></p>
+<h3 id="added-8">Added</h3>
+<ul>
+<li>VS Code: <code>schaltpult.defaultChatLocation</code> chooses whether the chat opens in the
+sidebar or an editor tab.</li>
+<li>Website ACP support page, and guides for accounts, fork, rewind and background
+tasks.</li>
+</ul>
+<h3 id="removed">Removed</h3>
+<ul>
+<li>Web app: the launcher’s ineffective Change control for the working directory;
+the directory is shown as plain text.</li>
+</ul>
+<h3 id="fixed-8">Fixed</h3>
+<ul>
+<li>Reconnects that fail or need sign-in keep the chat, with its transcript, draft
+and queued prompts; a cancelled or failed terminal sign-in no longer closes
+it.</li>
+<li>Agent crashes and errors while finding agents report the exit code and error
+output promptly; a rejected cancel or a failing web app handler no longer
+stops the server.</li>
+<li>Fork and rewind keep all rows and images of a prompt over several lines; a
+reconnect clears stale background tasks and offers fork and rewind again.</li>
+<li>Slash commands list the exact name first; clicking a focused option or model
+field opens its list again; an unreadable attachment is named while the other
+files still attach.</li>
+<li>An unticked required checkbox is sent as a no instead of an error; options
+show their descriptions; a list cut after 100 options says so.</li>
+<li>HTML in agent text is shown as plain text; stray empty code blocks are gone;
+long agent error output shows only its newest 2000 characters.</li>
+<li>Attachments stay with queued sends; closing a chat with queued prompts or
+background tasks asks first, and the card counts them.</li>
+<li>Stop and consent cards stay with their own chat; a lost connection during
+reset says the result is unknown; a setting edited during a save keeps the
+newer value.</li>
+<li>A session load no longer takes you away from the chat you switched to; a
+refused slash command keeps its text; a prompt cancelled before it is sent
+no longer blocks the next queued prompt.</li>
+<li>VS Code: renaming an agent updates the right settings scope; forgetting a
+session matches its agent and folder; a sign-in method picked while finding
+agents matches the method, and agents with ACP v2 or auto protocol show their
+protocol version.</li>
+</ul>
+<h2 id="v0.6">0.6</h2>
+<p>22 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.5.0...0.6">Compare on GitHub</a></p>
+<h3 id="added-9">Added</h3>
+<ul>
+<li>Fork a chat: continue from a reply in a new chat, or edit a prompt in a new
+chat.</li>
+<li>Rewind a chat to an earlier prompt and edit it in place; the removed prompt
+returns to the message box.</li>
+<li>Background tasks: list the agent’s background tasks with status, jump to the
+terminal and Stop where offered, in VS Code and the web app; overview cards
+count them and closing a chat with running tasks asks first.</li>
+<li>Agent account: see the signed-in account and sign in or sign out from the View
+menu; a sign-in card when the agent reports signed out; VS Code shows the
+arguments and variables a terminal sign-in adds, with a warning for <code>PATH</code> or
+<code>NODE_OPTIONS</code>.</li>
+<li>ACP agent configuration guide on the website.</li>
+</ul>
+<h3 id="fixed-9">Fixed</h3>
+<ul>
+<li>Session history is written when the first prompt is sent, so shutting down
+during a long first turn no longer loses the chat.</li>
+<li>Files and text attached during a turn survive its end or failure; messages
+with only attachments no longer include an empty text block.</li>
+<li>An agent that exits with code 0 leaves the chat recoverable with Reconnect;
+cancel, retry and launch races no longer switch the tab to another chat.</li>
+<li>Windows: large input to an agent is split so it stays under the helper’s line
+limit; older ACP v1 agents that omit agent details are accepted.</li>
+<li>Shift+Enter in the slash popup inserts a newline; tool output counts as
+progress for the stalled-turn warning; auto-approve prefers a one-time allow
+over a permanent one.</li>
+<li>A line in the terminal transcript stays until something overwrites it;
+subagents follow later changes to an inherited working directory.</li>
+</ul>
+<h2 id="v0.5.0">0.5.0</h2>
+<p>21 December 2026 · <a href="https://github.com/schaltpult/schaltpult/releases/tag/0.5.0">Compare on GitHub</a></p>
+<h3 id="added-10">Added</h3>
+<ul>
+<li>First public release: VS Code extension and standalone web app sharing one
+chat core for running ACP agents as chat sessions.</li>
+<li>Agents configured by exact command and arguments, explicit launch consent,
+permission cards or auto-approve with audit, and working-directory choice.</li>
+<li>Session history with resume or replay, sign-in states, stalled-turn warning,
+and explicit recovery choices.</li>
+<li>Web app: loopback server with optional single-operator password gate, multiple
+tabs per project, shared queue, read-only project files, reconnect with resume,
+and phone-width layout.</li>
+<li>VS Code: chat in the sidebar or an editor tab, display modes, traffic log, and
+inactivity warning settings.</li>
+</ul>
+</div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/reference/acp-support/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Previous<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>ACP support</span></span></a><a href="/gallery/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Next<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Gallery</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
