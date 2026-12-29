@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Changelog | Schaltpult</title><link rel="canonical" href="https://schaltpult.github.io/reference/changelog/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.5.3"/><meta name="generator" content="Starlight v0.43.4"/><meta property="og:title" content="Changelog"/><meta property="og:type" content="article"/><meta property="og:url" content="https://schaltpult.github.io/reference/changelog/"/><meta property="og:locale" content="en"/><meta property="og:description" content="What is new, changed and fixed in each Schaltpult release."/><meta property="og:site_name" content="Schaltpult"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="What is new, changed and fixed in each Schaltpult release."/><style>
-:root { color-scheme: dark; --sp-bg: #181825;--sp-surface: #1e1e2e;--sp-surface-2: #313244;--sp-surface-3: #45475a;--sp-thought-bg: #262636;--sp-border: #45475a;--sp-border-strong: #6c7086;--sp-text: #cdd6f4;--sp-text-2: #a6adc8;--sp-text-3: #9399b2;--sp-accent: #fab387;--sp-accent-hover: #fcc5a3;--sp-accent-text: #fab387;--sp-focus: #fab387;--sp-accent-soft: #41363c;--sp-on-accent: #11111b;--sp-warn: #f9e2af;--sp-warn-text: #f9e2af;--sp-warn-soft: #3d3940;--sp-ok: #a6e3a1;--sp-ok-soft: #313a3e;--sp-bad: #f38ba8;--sp-bad-soft: #3c2d3f;--sp-info: #89b4fa;--sp-info-soft: #2d334b;--sp-diff-add-bg: #313a3e;--sp-diff-add-fg: #a6e3a1;--sp-diff-del-bg: #3c2d3f;--sp-diff-del-fg: #f38ba8;--sp-shadow-color: rgb(0 0 0 / 0.35);--sp-shadow-1: 0 1px 2px rgb(0 0 0 / 0.35);--sp-shadow-2: 0 2px 8px rgb(0 0 0 / 0.45);--sp-shadow-3: 0 12px 32px rgb(0 0 0 / 0.6);--sp-scrim: rgb(17 17 27 / 0.55);--sp-ring-inset: rgb(17 17 27 / .35); --sp-1: 4px;--sp-2: 8px;--sp-3: 12px;--sp-4: 16px;--sp-5: 20px;--sp-6: 24px;--sp-8: 32px;--sp-font-sans: "Inter var", system-ui, -apple-system, "Segoe UI", sans-serif;--sp-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;--sp-text-xs: 11.5px;--sp-text-sm: 12.5px;--sp-text-md: 14px;--sp-text-lg: 16px;--sp-text-xl: 20px;--sp-leading: 1.55;--sp-leading-tight: 1.3;--sp-radius-sm: 6px;--sp-radius-md: 8px;--sp-radius-lg: 12px;--sp-radius-pill: 999px;--sp-ease: cubic-bezier(.2, .7, .2, 1);--sp-fast: 120ms;--sp-med: 200ms; --site-heading: #eceffc;--site-soft: #bac2de;--site-deep: #11111b;--site-field: #313244;--site-paper: #1e1e2e;--site-paper-alt: #181825;--site-pill: #eceffc;--site-pill-ink: #11111b;--site-accent-hover: #fcc5a3;--site-code: #11111b;--site-term-text: #cdd6f4;--site-term-text-2: #a6adc8;--site-term-border: #45475a;--site-term-ok: #a6e3a1;--site-term-bad: #f38ba8;--site-term-warn: #f9e2af;--site-ink: #11111b;--site-caution: #f9e2af; }
+:root { color-scheme: dark; --sp-bg: #181825;--sp-surface: #1e1e2e;--sp-surface-2: #313244;--sp-surface-3: #45475a;--sp-thought-bg: #262636;--sp-border: #45475a;--sp-border-strong: #6c7086;--sp-text: #cdd6f4;--sp-text-2: #a6adc8;--sp-text-3: #9399b2;--sp-accent: #fab387;--sp-accent-hover: #fcc5a3;--sp-accent-text: #fab387;--sp-focus: #fab387;--sp-accent-soft: #41363c;--sp-on-accent: #11111b;--sp-warn: #f9e2af;--sp-warn-text: #f9e2af;--sp-warn-soft: #3d3940;--sp-ok: #a6e3a1;--sp-ok-soft: #313a3e;--sp-bad: #f38ba8;--sp-bad-soft: #3c2d3f;--sp-info: #89b4fa;--sp-info-soft: #2d334b;--sp-diff-add-bg: #313a3e;--sp-diff-add-fg: #a6e3a1;--sp-diff-del-bg: #3c2d3f;--sp-diff-del-fg: #f38ba8;--sp-shadow-color: rgb(0 0 0 / 0.35);--sp-shadow-1: 0 1px 2px rgb(0 0 0 / 0.35);--sp-shadow-2: 0 2px 8px rgb(0 0 0 / 0.45);--sp-shadow-3: 0 12px 32px rgb(0 0 0 / 0.6);--sp-scrim: rgb(17 17 27 / 0.55);--sp-ring-inset: rgb(17 17 27 / .35); --sp-1: 4px;--sp-2: 8px;--sp-3: 12px;--sp-4: 16px;--sp-5: 20px;--sp-6: 24px;--sp-8: 32px;--sp-font-sans: "Inter var", system-ui, -apple-system, "Segoe UI", sans-serif;--sp-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;--sp-text-xs: 11.5px;--sp-text-sm: 12.5px;--sp-text-md: 14px;--sp-text-lg: 16px;--sp-text-xl: 20px;--sp-leading: 1.55;--sp-leading-tight: 1.3;--sp-radius-sm: 6px;--sp-radius-md: 8px;--sp-radius-lg: 12px;--sp-radius-pill: 999px;--sp-ease: cubic-bezier(.2, .7, .2, 1);--sp-fast: 120ms;--sp-med: 200ms; --site-heading: #eceffc;--site-soft: #bac2de;--site-on-ink: #ffffff;--site-caution-code-bg: rgb(17 17 27 / 0.1);--site-deep: #11111b;--site-field: #313244;--site-paper: #1e1e2e;--site-paper-alt: #181825;--site-pill: #eceffc;--site-pill-ink: #11111b;--site-accent-hover: #fcc5a3;--site-code: #11111b;--site-term-text: #cdd6f4;--site-term-text-2: #a6adc8;--site-term-border: #45475a;--site-term-ok: #a6e3a1;--site-term-bad: #f38ba8;--site-term-warn: #f9e2af;--site-ink: #11111b;--site-caution: #f9e2af; }
 :root[data-theme='light'] { color-scheme: light; --sp-bg: #e6e9ef;--sp-surface: #eff1f5;--sp-surface-2: #dce0e8;--sp-surface-3: #bcc0cc;--sp-thought-bg: #e5e7ee;--sp-border: #bcc0cc;--sp-border-strong: #7c7f93;--sp-text: #4c4f69;--sp-text-2: #5c5f77;--sp-text-3: #5c5f77;--sp-accent: #fe640b;--sp-accent-hover: #fe640b;--sp-accent-text: #aa4407;--sp-focus: #aa4407;--sp-accent-soft: #f6dccb;--sp-on-accent: #11111b;--sp-warn: #df8e1d;--sp-warn-text: #8a5a0f;--sp-warn-soft: #f1e3cb;--sp-ok: #2d751e;--sp-ok-soft: #d9ead3;--sp-bad: #bd0e33;--sp-bad-soft: #f3d0d8;--sp-info: #0a54e7;--sp-info-soft: #d3def7;--sp-diff-add-bg: #d9ead3;--sp-diff-add-fg: #2d751e;--sp-diff-del-bg: #f3d0d8;--sp-diff-del-fg: #b00d30;--sp-shadow-color: rgb(76 79 105 / 0.08);--sp-shadow-1: 0 1px 2px rgb(76 79 105 / 0.08);--sp-shadow-2: 0 2px 8px rgb(76 79 105 / 0.12);--sp-shadow-3: 0 12px 32px rgb(76 79 105 / 0.18);--sp-scrim: rgb(76 79 105 / 0.28);--sp-ring-inset: rgb(17 17 27 / .35); --site-heading: #1e1e2e;--site-soft: #4c4f69;--site-deep: #dce0e8;--site-field: #ccd0da;--site-paper: #fbfcfe;--site-paper-alt: #eff1f5;--site-pill: #1e1e2e;--site-pill-ink: #ffffff;--site-code: #1e1e2e; }
 :root, :root[data-theme='light'] { 
   --sl-color-white: var(--site-heading);
@@ -54,7 +54,7 @@
 			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
 		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
 	})();
-</script><link rel="stylesheet" href="/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/_astro/common.2JSqLwd2.css"><style>@layer starlight.components.icon{svg[data-astro-cid-hkc32dio]{color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
+</script><link rel="stylesheet" href="/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/_astro/common.B3vMnYIf.css"><style>@layer starlight.components.icon{svg[data-astro-cid-hkc32dio]{color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
 @layer starlight.components{.sl-steps{--bullet-size:calc(var(--sl-line-height) * 1rem);--bullet-margin:.375rem;counter-reset:steps-counter var(--sl-steps-start,0);padding-inline-start:0;list-style:none}.sl-steps>li{counter-increment:steps-counter;padding-inline-start:calc(var(--bullet-size) + 1rem);min-height:calc(var(--bullet-size) + var(--bullet-margin));padding-bottom:1px;position:relative}.sl-steps>li+li{margin-top:0}.sl-steps>li:before{content:counter(steps-counter);top:0;width:var(--bullet-size);height:var(--bullet-size);line-height:var(--bullet-size);font-size:var(--sl-text-xs);text-align:center;color:var(--sl-color-white);background-color:var(--sl-color-gray-6);box-shadow:inset 0 0 0 1px var(--sl-color-gray-5);border-radius:99rem;font-weight:600;position:absolute;inset-inline-start:0}.sl-steps>li:after{--guide-width:1px;content:"";top:calc(var(--bullet-size) + var(--bullet-margin));bottom:var(--bullet-margin);width:var(--guide-width);background-color:var(--sl-color-hairline-light);position:absolute;inset-inline-start:calc((var(--bullet-size) - var(--guide-width)) / 2)}}@layer starlight.content{.sl-steps>li>:first-child{--lh:calc(1em * var(--sl-line-height));--shift-y:calc(.5 * (var(--bullet-size) - var(--lh)));transform:translateY(var(--shift-y));margin-bottom:var(--shift-y)}.sl-steps>li>:first-child:where(h1,h2,h3,h4,h5,h6){--lh:calc(1em * var(--sl-line-height-headings))}@supports (--prop:1lh){.sl-steps>li>:first-child{--lh:1lh}}}.store-links[data-astro-cid-yndlbk22]{flex-wrap:wrap;gap:10px;display:flex}
 @layer starlight.components{.sl-link-button[data-astro-cid-dcqstdaq]{font-size:var(--sl-text-sm);outline-offset:.25rem;border:1px solid #0000;border-radius:999rem;align-items:center;gap:.5em;padding:.4375rem 1.125rem;line-height:1.1875;text-decoration:none;display:inline-flex}.sl-link-button[data-astro-cid-dcqstdaq].primary{background:var(--sl-color-text-accent);border-color:var(--sl-color-text-accent);color:var(--sl-color-black)}.sl-link-button[data-astro-cid-dcqstdaq].primary:hover{color:var(--sl-color-black)}.sl-link-button[data-astro-cid-dcqstdaq].secondary{border-color:inherit;color:var(--sl-color-white)}.sl-link-button[data-astro-cid-dcqstdaq].minimal{color:var(--sl-color-white);padding-inline:0}.sl-link-button[data-astro-cid-dcqstdaq] svg{flex-shrink:0}@media (width>=50rem){.sl-link-button[data-astro-cid-dcqstdaq]{font-size:var(--sl-text-base);padding:.9375rem 1.25rem}}.sl-markdown-content .sl-link-button[data-astro-cid-dcqstdaq]{margin-inline-end:1rem}.sl-markdown-content .sl-link-button[data-astro-cid-dcqstdaq]:not(:where(p *)){margin-block:1rem}}
 </style><script type="module" src="/_astro/page.BBhK4Yit.js"></script></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><a href="/" class="site-title sl-flex" data-astro-cid-6rvad3va><img class="light:sl-hidden print:hidden" alt="Schaltpult" src="/_astro/logo-dark.C66e86rZ.svg" width="64" height="64" data-astro-cid-6rvad3va><img class="dark:sl-hidden print:block" alt="Schaltpult" src="/_astro/logo-light.BwnSX13-.svg" width="64" height="64" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>Schaltpult</span></a></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
@@ -105,9 +105,126 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><nav class="site-nav" aria-label="Site" data-astro-cid-o2gh7vpa><a href="/getting-started/" aria-current="true" data-astro-cid-o2gh7vpa>Docs</a><a href="/#install" data-astro-cid-o2gh7vpa>Install</a><a href="/#agents" data-astro-cid-o2gh7vpa>Agents</a><a href="/security/" data-astro-cid-o2gh7vpa>Security</a></nav><a href="https://github.com/schaltpult/schaltpult" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="2" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.14.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.14.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.13.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.13.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.12.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.12.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.11.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.11.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.10.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.10.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.7" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.7</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.6" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.6</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.5.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.5.0</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="2"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.14.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.14.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.13.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.13.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.12.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.12.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.11.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.11.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.10.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.10.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.7" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.7</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.6" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.6</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.5.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.5.0</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="page-title" data-astro-cid-u72m6wot><h1 id="_top" data-astro-cid-u72m6wot>Changelog</h1><p data-astro-cid-u72m6wot>What is new, changed and fixed in each Schaltpult release.</p></div></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><h2 id="v0.14.0">0.14.0</h2>
-<p>27 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.13.0...0.14.0">Compare on GitHub</a></p>
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="2" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.15.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.15.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.14.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.14.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.13.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.13.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.12.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.12.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.11.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.11.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.10.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.10.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.7" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.7</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.6" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.6</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.5.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.5.0</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="2"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.15.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.15.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.14.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.14.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.13.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.13.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.12.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.12.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.11.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.11.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.10.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.10.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.9.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.9.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.1" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.1</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.8.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.8.0</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.7" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.7</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.6" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.6</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#v0.5.0" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>0.5.0</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="page-title" data-astro-cid-u72m6wot><h1 id="_top" data-astro-cid-u72m6wot>Changelog</h1><p data-astro-cid-u72m6wot>What is new, changed and fixed in each Schaltpult release.</p></div></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><h2 id="v0.15.0">0.15.0</h2>
+<p>29 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.14.0...0.15.0">Compare on GitHub</a></p>
 <h3 id="added">Added</h3>
+<ul>
+<li>Web app: two new densities in <strong>Settings → Appearance</strong>. <strong>Dense</strong> has less
+space, smaller secondary text and no corners, shadows or motion. <strong>Extra
+dense</strong> also drops the boxes, the fills and the gaps between messages. Both
+apply to every surface, drawers and dialogs included.</li>
+<li>Terminal client: a <strong>Dense</strong> layout in the menu under <strong>This terminal client</strong>.
+Only your own messages keep an empty line above them, answers have no “Agent”
+line, and the lists have no empty lines. It is off until you choose it.</li>
+<li>Web app, VS Code and terminal client: <strong>Mark all read</strong> clears the unread
+marks of all running agents and subagents of the open project at once. It is
+there only while something is unread, and other tabs and clients keep their
+own marks.</li>
+<li>Web app: on a wide window, <strong>This chat</strong> opens beside the first conversation.
+The conversation keeps at least 560 px beside it.</li>
+<li>Website: new landing page and docs design, with simulated chat demos, a
+changelog page and demo videos that play on click.</li>
+</ul>
+<h3 id="changed">Changed</h3>
+<ul>
+<li>Web app: activity times stand in one right-hand column on every agent card,
+whether or not the card has subagents or waits for an answer.</li>
+<li>Web app: <strong>Comfortable</strong> adds space on every surface, not only in lists and
+rows.</li>
+<li>Terminal client: questions stand in a frame. One question with choices is
+answered by a number or <code>Enter</code>; several choices are ticked by number and sent
+with <code>Enter</code>; <code>d</code> declines and <code>c</code> cancels. A form with several questions goes
+on with each answer and lists all of them before it sends.</li>
+<li>Terminal client: the chat list has no empty lines below subagents, one between
+two chats, and names the agent before the title where the list is at least
+40 columns wide.</li>
+<li>Web app and VS Code: menus stay open when the app moves focus by itself, such
+as when a start fails or a chat arrives. <code>Tab</code> closes them without returning
+focus to the button that opened them.</li>
+<li>Terminal client: the flat menu has the same entries as the grouped menu,
+including sign in, sign out and the usage-limit entries, and its filter also
+finds values inside chooser pages.</li>
+<li>Web app and VS Code: when the agent renames the session, the message box
+placeholder follows at once.</li>
+<li>Terminal client: the dialog with a browser sign-in link says that most
+terminals need <code>Shift</code> or <code>Ctrl</code> with a click.</li>
+<li>Internal: domain logic, validation, projections, persistence and formatting
+were consolidated into host-neutral modules shared by VS Code, the web app
+and the terminal client; server, webview and client internals were split by
+responsibility, timeline and subagent projections do less work on long chats,
+and agent definitions share one implementation.</li>
+<li>Internal: tests were split into focused files with shared fixtures,
+deterministic waits and complete teardown; browser tests and tooling scripts
+are type-checked, the website’s media, agent catalogue and docs checks share
+one contract, and Windows script tooling runs npm, mocha and playwright
+through their JavaScript entry points without a shell.</li>
+</ul>
+<h3 id="fixed">Fixed</h3>
+<ul>
+<li>Web app: when the chat column is narrow, the chat actions that wrap no longer
+cover the first line of the chat.</li>
+<li>Costs are shown with at most three decimals, in the web app, terminal client
+and VS Code.</li>
+<li>Web app and VS Code: a subagent’s open form or answered card no longer appears
+in the root chat; returning from a subagent restores the root’s own form.</li>
+<li>An open tool run keeps its place when text arrives; a refused rewind gives
+back the row actions; repeated entries in <strong>Recent messages</strong> keep their own
+details.</li>
+<li>Question forms: <strong>Back</strong> focuses the question page that is shown.</li>
+<li>A queue change is announced once to screen readers.</li>
+<li>A pasted link to a web image stays in the message; completing a directory
+keeps the space after it; the agent form returns focus to the field or
+argument row it came from; a failed insert of review comments stays visible.</li>
+<li>When a stop question is asked again because the chat changed, it can be
+confirmed; an older agent list no longer changes what is permitted; after a
+pending request disappears, focus goes to the next shown request; the command
+palette marks the right characters in names with unusual capitals.</li>
+<li>Queued messages are sent again after sign-in and after a successful retry.</li>
+<li>Web app: a failed-message conflict stays open while <strong>Replace</strong> or <strong>Append</strong>
+is in flight, and several failed messages can be recovered while their chat
+opens. Each recovery has its own wait, so one without an answer no longer
+releases the others.</li>
+<li>Web app: after a failed start the launcher offers its first message once; an
+older pending read no longer overwrites an agent draft that was just opened;
+the Files view keeps saved scroll offsets until its first render and saves the
+content scroll position.</li>
+<li>A message already accepted is not sent twice when it is repeated with the same
+attachments after a reconnect; a send-now replay that the server routed
+differently is recognised as the same message; a malformed action id is
+refused before anything is sent.</li>
+<li>Messages and receipts that arrive with a welcome or a stopped chat after a
+reconnect are no longer dropped; a restore that waits for its chat ends when
+another chat is chosen or the activation is refused.</li>
+<li>An uncertain delivery withdraws the older “not yet confirmed” sentence, and a
+session option that the agent did not confirm is not remembered for the next
+chat.</li>
+<li>Only one server can use a state directory even when two start at the same
+time; a start that fails leaves no listener open; <code>--host []</code> is refused.</li>
+<li>A patch that adds or removes nothing at the end of a file gets the right
+trailing newline.</li>
+<li>Terminal client: control characters are removed from usage-limit names,
+change kinds and project problems before they are drawn, a click on the last
+line of a short list works, links to a message accept the same long ids as
+tool calls, projects at <code>/</code> or a drive root resolve their files, and session
+rows without a last-active time have no leading space.</li>
+<li>Terminal client: <strong>Save as Markdown</strong> names every file of a diff and never
+cuts a character pair in the suggested file name.</li>
+<li>An agent named like <code>constructor</code> or <code>__proto__</code> can be listed, edited and
+removed; changing the history folder no longer mixes sessions from the old
+folder into the new listing.</li>
+<li>Web app and VS Code: when a consent cannot be saved, the chat it covered comes
+back instead of leaving the launcher.</li>
+<li>VS Code: a message that needs action while no chat surface is attached is
+shown as a native notification instead of being dropped.</li>
+<li>Nested subagent unread marks clear when the nested subagent is opened; after
+a reconnect, a subagent replayed without a work state no longer shows as
+needing input, and a restored idle subagent can still be stopped.</li>
+<li>After a reconnect, the transcript no longer jumps to the end because a local
+notice is taken for its reading position.</li>
+</ul>
+<h2 id="v0.14.0">0.14.0</h2>
+<p>27 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.13.0...0.14.0">Compare on GitHub</a></p>
+<h3 id="added-1">Added</h3>
 <ul>
 <li>The transcript shows when the agent compacts its context, with the summary it
 kept folded below, where the agent reports it.</li>
@@ -151,7 +268,7 @@ a mark for answered and required ones. The terminal client shows one at a time;
 <code>Left</code> and <code>Right</code> go to another.</li>
 <li>A message that the agent took during a turn says “Added to the running turn”.</li>
 </ul>
-<h3 id="changed">Changed</h3>
+<h3 id="changed-1">Changed</h3>
 <ul>
 <li>Terminal client: a chat in the list names its directory only when it is not
 that of the open project, as in the web app.</li>
@@ -170,7 +287,7 @@ inherits.</li>
 stop. The agent then stays, and a message says how many did not stop. Queued
 messages that were cleared are counted.</li>
 </ul>
-<h3 id="fixed">Fixed</h3>
+<h3 id="fixed-1">Fixed</h3>
 <ul>
 <li>Question forms show the question itself. Before, some agents’ forms showed only
 a short title. What an option means is now visible text in the web app and VS
@@ -318,7 +435,7 @@ when the panel is opened again.</li>
 </ul>
 <h2 id="v0.13.0">0.13.0</h2>
 <p>25 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.12.0...0.13.0">Compare on GitHub</a></p>
-<h3 id="added-1">Added</h3>
+<h3 id="added-2">Added</h3>
 <ul>
 <li><strong>Find in this chat</strong> (<code>Alt+K</code>, or the menu) in the web app and VS Code:
 searches messages, tools and reasoning, goes from match to match and unfolds
@@ -344,13 +461,13 @@ that is not open, or edit and remove an agent.</li>
 under “This terminal client” in the menu. The terminal’s own colours stay the
 default.</li>
 </ul>
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 <ul>
 <li>Going back to an earlier message (<strong>Edit here</strong>) now needs an agent that uses
 ACP v2. The protocol dropped it from v1. Forking still works with both.</li>
 <li>Updated the ACP SDK to 2.16.1 and the Markdown parser to 18.4.4.</li>
 </ul>
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 <ul>
 <li>Terminal client: <code>Ctrl+C</code> in the external editor no longer closes the client
 now and then.</li>
@@ -365,7 +482,7 @@ of asking to stop the agent.</li>
 </ul>
 <h2 id="v0.12.0">0.12.0</h2>
 <p>25 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.11.0...0.12.0">Compare on GitHub</a></p>
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 <ul>
 <li>Terminal client: a draft is offered again after quitting with “keep the server running”.</li>
 <li>Terminal client: quitting warns about scheduled messages that will not be sent on time.</li>
@@ -398,7 +515,7 @@ of asking to stop the agent.</li>
 </ul>
 <h2 id="v0.11.0">0.11.0</h2>
 <p>24 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.10.0...0.11.0">Compare on GitHub</a></p>
-<h3 id="added-2">Added</h3>
+<h3 id="added-3">Added</h3>
 <ul>
 <li><strong>Continue in the browser…</strong> in the terminal menu gives a link that shows
 the chat in the web app, to click or copy. It signs one browser in and works
@@ -418,14 +535,14 @@ values and typing finds a value of any option. <code>/model</code> opens the mod
 <li>Links in answers and in the question to open a website are terminal links
 (OSC 8) in every terminal.</li>
 </ul>
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 <ul>
 <li>Slash commands are listed by alphabet, in all clients; the best matches still
 come first. The key names at the bottom of the terminal go by key number.</li>
 <li>Starting the server on a non-loopback address prints a warning on stderr that
 it is reachable from the network.</li>
 </ul>
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 <ul>
 <li>A sign-in link from the terminal client opens the project also when no chat is
 open there.</li>
@@ -436,7 +553,7 @@ first line or the key bar was ignored.</li>
 </ul>
 <h2 id="v0.10.0">0.10.0</h2>
 <p>24 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.9.1...0.10.0">Compare on GitHub</a></p>
-<h3 id="added-3">Added</h3>
+<h3 id="added-4">Added</h3>
 <ul>
 <li>Complete file paths with <code>@</code> in the web app and VS Code.</li>
 <li>Add the editor selection, files or problems to the chat from VS Code.</li>
@@ -461,12 +578,12 @@ by itself. The <code>keepUnsent</code> setting turns this off and removes what i
 <li>A line after a finished turn gives its duration and tool call count.</li>
 <li>Keyboard shortcuts overview behind <code>?</code> in the web app.</li>
 </ul>
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 <ul>
 <li>Streamed text updates once per drawn frame, so fast output no longer blocks
 clicks or switching chats.</li>
 </ul>
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 <ul>
 <li>Terminal client: the reading place returns to the same text when “New since
 you left” appears or goes.</li>
@@ -474,19 +591,19 @@ you left” appears or goes.</li>
 </ul>
 <h2 id="v0.9.1">0.9.1</h2>
 <p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.9.0...0.9.1">Compare on GitHub</a></p>
-<h3 id="added-4">Added</h3>
+<h3 id="added-5">Added</h3>
 <ul>
 <li>Terminal client: <strong>Add project…</strong> in the project list; it asks for the path at
 once, asks again when the path is refused, and Esc returns to the project.</li>
 </ul>
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 <ul>
 <li>Website tutorial, guide and FAQ explain adding a project from the terminal
 client and that chats of all projects are visible at once.</li>
 </ul>
 <h2 id="v0.9.0">0.9.0</h2>
 <p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.8.1...0.9.0">Compare on GitHub</a></p>
-<h3 id="added-5">Added</h3>
+<h3 id="added-6">Added</h3>
 <ul>
 <li>Supervise chats across several projects at once in the web app and terminal
 client: chats grouped under project headers, opening another project’s chat,
@@ -503,7 +620,7 @@ mouse wheel scrolling without moving the selection.</li>
 <li>Web app: git branch in the header.</li>
 <li>Website tutorials, screenshots and videos cover several projects.</li>
 </ul>
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 <ul>
 <li>Terminal client: F7 jumps to a waiting chat in any project, and an agent
 chosen for a new chat starts only in its project.</li>
@@ -518,14 +635,14 @@ is running.</li>
 </ul>
 <h2 id="v0.8.1">0.8.1</h2>
 <p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.8.0...0.8.1">Compare on GitHub</a></p>
-<h3 id="added-6">Added</h3>
+<h3 id="added-7">Added</h3>
 <ul>
 <li>New chat faders icon, with a PNG icon for the VS Code Marketplace.</li>
 <li>Demo videos on the front page, including a tour of one live chat on the
 browser, phone and terminal client.</li>
 <li>Prompt search shows when an agent is waiting and survives a lost connection.</li>
 </ul>
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 <ul>
 <li>Terminal client: unsent text is kept across a chat switch, and a command that
 cannot be sent while offline says so.</li>
@@ -534,7 +651,7 @@ pending after reconnecting (web app too).</li>
 <li>Terminal client package works on any platform (Node 24; tested on Linux,
 expected on macOS, use WSL2 on Windows).</li>
 </ul>
-<h3 id="fixed-6">Fixed</h3>
+<h3 id="fixed-7">Fixed</h3>
 <ul>
 <li>Token counts near one million show “1m” instead of “1000k”.</li>
 <li>Saving a chat as Markdown no longer puts headings inside tool lists.</li>
@@ -543,7 +660,7 @@ cutting content.</li>
 </ul>
 <h2 id="v0.8.0">0.8.0</h2>
 <p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.7...0.8.0">Compare on GitHub</a></p>
-<h3 id="added-7">Added</h3>
+<h3 id="added-8">Added</h3>
 <ul>
 <li>Terminal client: chat in the terminal, with subagents, saved sessions, forks,
 files, attachments and reset; starts its own server or joins one that already
@@ -559,11 +676,11 @@ terminal client.</li>
 <li>Paste clipboard images into the terminal client, also over SSH.</li>
 <li>Website redesign: landing page, docs, gallery and terminal client tutorial.</li>
 </ul>
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 <ul>
 <li>The web app lists Agents above Running agents, as VS Code does.</li>
 </ul>
-<h3 id="fixed-7">Fixed</h3>
+<h3 id="fixed-8">Fixed</h3>
 <ul>
 <li>Terminal client: Ctrl+C in the external editor no longer quits the client or
 its server; two clients can no longer start two servers on the same state.</li>
@@ -574,7 +691,7 @@ View menu that scrolls.</li>
 </ul>
 <h2 id="v0.7">0.7</h2>
 <p>23 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.6...0.7">Compare on GitHub</a></p>
-<h3 id="added-8">Added</h3>
+<h3 id="added-9">Added</h3>
 <ul>
 <li>VS Code: <code>schaltpult.defaultChatLocation</code> chooses whether the chat opens in the
 sidebar or an editor tab.</li>
@@ -586,7 +703,7 @@ tasks.</li>
 <li>Web app: the launcher’s ineffective Change control for the working directory;
 the directory is shown as plain text.</li>
 </ul>
-<h3 id="fixed-8">Fixed</h3>
+<h3 id="fixed-9">Fixed</h3>
 <ul>
 <li>Reconnects that fail or need sign-in keep the chat, with its transcript, draft
 and queued prompts; a cancelled or failed terminal sign-in no longer closes
@@ -618,7 +735,7 @@ protocol version.</li>
 </ul>
 <h2 id="v0.6">0.6</h2>
 <p>22 December 2026 · <a href="https://github.com/schaltpult/schaltpult/compare/0.5.0...0.6">Compare on GitHub</a></p>
-<h3 id="added-9">Added</h3>
+<h3 id="added-10">Added</h3>
 <ul>
 <li>Fork a chat: continue from a reply in a new chat, or edit a prompt in a new
 chat.</li>
@@ -633,7 +750,7 @@ arguments and variables a terminal sign-in adds, with a warning for <code>PATH</
 <code>NODE_OPTIONS</code>.</li>
 <li>ACP agent configuration guide on the website.</li>
 </ul>
-<h3 id="fixed-9">Fixed</h3>
+<h3 id="fixed-10">Fixed</h3>
 <ul>
 <li>Session history is written when the first prompt is sent, so shutting down
 during a long first turn no longer loses the chat.</li>
@@ -651,7 +768,7 @@ subagents follow later changes to an inherited working directory.</li>
 </ul>
 <h2 id="v0.5.0">0.5.0</h2>
 <p>21 December 2026 · <a href="https://github.com/schaltpult/schaltpult/releases/tag/0.5.0">Compare on GitHub</a></p>
-<h3 id="added-10">Added</h3>
+<h3 id="added-11">Added</h3>
 <ul>
 <li>First public release: VS Code extension and standalone web app sharing one
 chat core for running ACP agents as chat sessions.</li>
