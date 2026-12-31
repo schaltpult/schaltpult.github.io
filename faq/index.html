@@ -159,7 +159,7 @@
 <p>Use Node 24 or newer if you have it: it is the recommended runtime for the web app server and the terminal client. Both also run on Bun 1.5 or newer.</p>
 <ul>
 <li><code dir="auto">bin/schaltpult-web</code> and <code dir="auto">bin/schaltpult-tui</code> use Node, or Bun when Node is not installed.</li>
-<li>To choose the runtime yourself, start <code dir="auto">schaltpult-web-node</code> or <code dir="auto">schaltpult-web-bun</code>, and <code dir="auto">schaltpult-tui-node</code> or <code dir="auto">schaltpult-tui-bun</code>.</li>
+<li>To choose the runtime yourself, add <code dir="auto">--node</code> or <code dir="auto">--bun</code>, for example <code dir="auto">bin/schaltpult-tui --bun</code>.</li>
 <li>When the terminal client starts its own server, that server uses the same runtime.</li>
 <li>On Bun, always start with a launcher, not with plain <code dir="auto">bun</code>: see <a href="/security/#running-on-bun">Running on Bun</a>.</li>
 </ul>
